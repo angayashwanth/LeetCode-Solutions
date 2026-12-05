@@ -84,6 +84,7 @@ A collection of LeetCode solutions in Python, C, and Java, documenting my journe
 | [2012-sum-of-beauty-in-the-array](https://github.com/angayashwanth/LeetCode-Solutions/tree/master/2012-sum-of-beauty-in-the-array) |
 | [2451-odd-string-difference](https://github.com/angayashwanth/LeetCode-Solutions/tree/master/2451-odd-string-difference) |
 | [2540-minimum-common-value](https://github.com/angayashwanth/LeetCode-Solutions/tree/master/2540-minimum-common-value) |
+| [2551-put-marbles-in-bags](https://github.com/angayashwanth/LeetCode-Solutions/tree/master/2551-put-marbles-in-bags) |
 | [2575-find-the-divisibility-array-of-a-string](https://github.com/angayashwanth/LeetCode-Solutions/tree/master/2575-find-the-divisibility-array-of-a-string) |
 | [2607-make-k-subarray-sums-equal](https://github.com/angayashwanth/LeetCode-Solutions/tree/master/2607-make-k-subarray-sums-equal) |
 | [2614-prime-in-diagonal](https://github.com/angayashwanth/LeetCode-Solutions/tree/master/2614-prime-in-diagonal) |
@@ -206,6 +207,7 @@ A collection of LeetCode solutions in Python, C, and Java, documenting my journe
 | [0268-missing-number](https://github.com/angayashwanth/LeetCode-Solutions/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/angayashwanth/LeetCode-Solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0881-boats-to-save-people](https://github.com/angayashwanth/LeetCode-Solutions/tree/master/0881-boats-to-save-people) |
+| [2551-put-marbles-in-bags](https://github.com/angayashwanth/LeetCode-Solutions/tree/master/2551-put-marbles-in-bags) |
 | [2607-make-k-subarray-sums-equal](https://github.com/angayashwanth/LeetCode-Solutions/tree/master/2607-make-k-subarray-sums-equal) |
 | [2679-sum-in-a-matrix](https://github.com/angayashwanth/LeetCode-Solutions/tree/master/2679-sum-in-a-matrix) |
 | [2780-minimum-index-of-a-valid-split](https://github.com/angayashwanth/LeetCode-Solutions/tree/master/2780-minimum-index-of-a-valid-split) |
@@ -215,6 +217,7 @@ A collection of LeetCode solutions in Python, C, and Java, documenting my journe
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/angayashwanth/LeetCode-Solutions/tree/master/0239-sliding-window-maximum) |
+| [2551-put-marbles-in-bags](https://github.com/angayashwanth/LeetCode-Solutions/tree/master/2551-put-marbles-in-bags) |
 | [2679-sum-in-a-matrix](https://github.com/angayashwanth/LeetCode-Solutions/tree/master/2679-sum-in-a-matrix) |
 ## Sliding Window
 |  |
@@ -225,6 +228,7 @@ A collection of LeetCode solutions in Python, C, and Java, documenting my journe
 |  |
 | ------- |
 | [0881-boats-to-save-people](https://github.com/angayashwanth/LeetCode-Solutions/tree/master/0881-boats-to-save-people) |
+| [2551-put-marbles-in-bags](https://github.com/angayashwanth/LeetCode-Solutions/tree/master/2551-put-marbles-in-bags) |
 | [2607-make-k-subarray-sums-equal](https://github.com/angayashwanth/LeetCode-Solutions/tree/master/2607-make-k-subarray-sums-equal) |
 ## Recursion
 |  |
