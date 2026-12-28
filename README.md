@@ -68,6 +68,7 @@ A collection of LeetCode solutions in Python, C, and Java, documenting my journe
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/angayashwanth/LeetCode-Solutions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/angayashwanth/LeetCode-Solutions/tree/master/0162-find-peak-element) |
+| [0169-majority-element](https://github.com/angayashwanth/LeetCode-Solutions/tree/master/0169-majority-element) |
 | [0239-sliding-window-maximum](https://github.com/angayashwanth/LeetCode-Solutions/tree/master/0239-sliding-window-maximum) |
 | [0268-missing-number](https://github.com/angayashwanth/LeetCode-Solutions/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/angayashwanth/LeetCode-Solutions/tree/master/0287-find-the-duplicate-number) |
@@ -113,6 +114,7 @@ A collection of LeetCode solutions in Python, C, and Java, documenting my journe
 | ------- |
 | [0141-linked-list-cycle](https://github.com/angayashwanth/LeetCode-Solutions/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/angayashwanth/LeetCode-Solutions/tree/master/0142-linked-list-cycle-ii) |
+| [0169-majority-element](https://github.com/angayashwanth/LeetCode-Solutions/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/angayashwanth/LeetCode-Solutions/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/angayashwanth/LeetCode-Solutions/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/angayashwanth/LeetCode-Solutions/tree/master/0349-intersection-of-two-arrays) |
@@ -208,6 +210,7 @@ A collection of LeetCode solutions in Python, C, and Java, documenting my journe
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/angayashwanth/LeetCode-Solutions/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/angayashwanth/LeetCode-Solutions/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/angayashwanth/LeetCode-Solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0881-boats-to-save-people](https://github.com/angayashwanth/LeetCode-Solutions/tree/master/0881-boats-to-save-people) |
@@ -274,6 +277,7 @@ A collection of LeetCode solutions in Python, C, and Java, documenting my journe
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/angayashwanth/LeetCode-Solutions/tree/master/0169-majority-element) |
 | [3913-sort-vowels-by-frequency](https://github.com/angayashwanth/LeetCode-Solutions/tree/master/3913-sort-vowels-by-frequency) |
 ## Queue
 |  |
@@ -355,4 +359,12 @@ A collection of LeetCode solutions in Python, C, and Java, documenting my journe
 |  |
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/angayashwanth/LeetCode-Solutions/tree/master/0300-longest-increasing-subsequence) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/angayashwanth/LeetCode-Solutions/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/angayashwanth/LeetCode-Solutions/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
